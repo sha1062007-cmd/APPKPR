@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="colorPrimary">#1a73e8</color>
+    <color name="colorPrimaryDark">#1557b0</color>
+    <color name="colorAccent">#34a853</color>
+    <color name="safe_green">#34a853</color>
+    <color name="warning_yellow">#fbbc05</color>
+    <color name="danger_red">#EA4335</color>
+    <color name="safe_bg">#e6f4ea</color>
+    <color name="warning_bg">#fef7e0</color>
+    <color name="danger_bg">#fce8e6</color>
+    <color name="ic_launcher_background">#1a73e8</color>
+</resources>

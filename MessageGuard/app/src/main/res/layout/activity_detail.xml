@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#f8f9fa">
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+        <TextView android:id="@+id/tv_detail_verdict"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textSize="22sp" android:textStyle="bold"
+            android:layout_marginBottom="8dp"/>
+        <ProgressBar android:id="@+id/progress_detail_risk"
+            style="@android:style/Widget.ProgressBar.Horizontal"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:max="100"
+            android:layout_marginBottom="16dp"/>
+        <TextView android:id="@+id/tv_detail_app"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textSize="14sp" android:textColor="#5f6368"
+            android:layout_marginBottom="4dp"/>
+        <TextView android:id="@+id/tv_detail_sender"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textSize="16sp" android:textStyle="bold"
+            android:layout_marginBottom="4dp"/>
+        <TextView android:id="@+id/tv_detail_subject"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textSize="14sp"
+            android:layout_marginBottom="8dp"/>
+        <TextView android:id="@+id/tv_detail_summary"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textSize="14sp"
+            android:layout_marginBottom="16dp"/>
+        <TextView android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Red Flags"
+            android:textSize="16sp" android:textStyle="bold"
+            android:layout_marginBottom="4dp"/>
+        <TextView android:id="@+id/tv_detail_flags"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textColor="#EA4335"
+            android:layout_marginBottom="16dp"/>
+        <TextView android:id="@+id/tv_detail_trust"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="8dp"/>
+        <TextView android:id="@+id/tv_detail_action"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textStyle="bold"
+            android:layout_marginBottom="8dp"/>
+        <TextView android:id="@+id/tv_detail_time"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textColor="#5f6368"
+            android:layout_marginBottom="24dp"/>
+        <Button android:id="@+id/btn_delete_detail"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Delete This Record"
+            android:backgroundTint="#EA4335"/>
+    </LinearLayout>
+</ScrollView>
