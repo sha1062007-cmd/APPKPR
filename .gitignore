@@ -24,3 +24,5 @@ build/
 app/build/ 
 MessageGuard/app/build/ 
 *.txt 
+*.env 
+.env 
